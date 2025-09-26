@@ -1,0 +1,11 @@
+# Ignore third-party SDK and generated docs in code searches
+OpenCV-android-sdk/
+**/javadoc/
+
+# Common noisy outputs (kept minimal; build tools usually ignore these)
+**/build/
+**/.gradle/
+
+# VCS and local logs
+.git/
+replay_*.log
